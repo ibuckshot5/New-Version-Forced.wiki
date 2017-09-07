@@ -1,7 +1,7 @@
 Setting up
 ======
 
-Requirements
+# Requirements
 ***
 
 ### Proxy (preferably [GoMan](http://goman.io))
