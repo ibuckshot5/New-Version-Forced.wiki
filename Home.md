@@ -17,10 +17,7 @@ Delay (`-cd` argument) Delay to check between version force checking (defaults t
 
 ## Setup script
 
-```git clone https://github.com/ibuckshot5/New-Version-Forced.git
-cd New-Version-Forced
-pip install -r requirements.txt
-python bot.py```
+`git clone https://github.com/ibuckshot5/New-Version-Forced.git && cd New-Version-Forced && pip install -r requirements.txt && python bot.py`
 
 Version Fields
 ======
